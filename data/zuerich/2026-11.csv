@@ -5996,3 +5996,21 @@ collected_utc,source_utc,id,name,status,free
 2026-11-30T22:38:21+00:00,2026-11-30T22:32:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,157
 2026-11-30T22:38:21+00:00,2026-11-30T22:28:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,50
 2026-11-30T22:38:21+00:00,2026-11-30T22:37:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,55
+2026-11-30T23:39:24+00:00,2026-11-30T23:38:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,508
+2026-11-30T23:39:24+00:00,2026-11-30T22:52:20Z,cityport,Parkhaus Cityport / Affolternstrasse 56,open,139
+2026-11-30T23:39:24+00:00,2026-11-30T23:30:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,124
+2026-11-30T23:39:24+00:00,2026-11-30T22:43:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,93
+2026-11-30T23:39:24+00:00,2026-11-30T23:38:20Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,151
+2026-11-30T23:39:24+00:00,2026-11-30T23:38:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,458
+2026-11-30T23:39:24+00:00,2026-11-30T22:49:20Z,jelmoli,Parkhaus Jelmoli / Steinmühleplatz 1,open,203
+2026-11-30T23:39:24+00:00,2026-11-30T23:01:20Z,jungholz,Parkhaus Jungholz / Jungholzstrasse 19,open,137
+2026-11-30T23:39:24+00:00,2026-11-30T23:09:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,123
+2026-11-30T23:39:24+00:00,2026-11-30T23:23:21Z,opera,Parkhaus Opéra / Schillerstrasse 5,open,279
+2026-11-30T23:39:24+00:00,2026-11-30T23:10:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,264
+2026-11-30T23:39:24+00:00,2026-11-30T22:39:21Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,165
+2026-11-30T23:39:24+00:00,2026-11-30T23:24:20Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,86
+2026-11-30T23:39:24+00:00,2026-11-30T22:44:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,494
+2026-11-30T23:39:24+00:00,2026-11-30T23:21:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,425
+2026-11-30T23:39:24+00:00,2026-11-30T23:32:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,157
+2026-11-30T23:39:24+00:00,2026-11-30T23:12:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,52
+2026-11-30T23:39:24+00:00,2026-11-30T23:31:21Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,57
