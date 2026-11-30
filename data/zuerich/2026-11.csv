@@ -5485,3 +5485,14 @@ collected_utc,source_utc,id,name,status,free
 2026-11-30T00:06:53+00:00,2026-11-30T00:04:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,158
 2026-11-30T00:06:53+00:00,2026-11-30T00:05:20Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,54
 2026-11-30T00:06:53+00:00,2026-11-29T23:58:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,59
+2026-11-30T01:27:51+00:00,2026-11-30T01:26:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,520
+2026-11-30T01:27:51+00:00,2026-11-30T01:22:21Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,72
+2026-11-30T01:27:51+00:00,2026-11-30T01:25:20Z,feldegg,Parkhaus Feldegg / Riesbachstrasse 7,open,125
+2026-11-30T01:27:51+00:00,2026-11-30T00:48:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,164
+2026-11-30T01:27:51+00:00,2026-11-30T01:26:20Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,460
+2026-11-30T01:27:51+00:00,2026-11-30T00:50:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,267
+2026-11-30T01:27:51+00:00,2026-11-30T01:13:20Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,90
+2026-11-30T01:27:51+00:00,2026-11-30T01:25:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,431
+2026-11-30T01:27:51+00:00,2026-11-30T00:57:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,159
+2026-11-30T01:27:51+00:00,2026-11-30T00:12:20Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,55
+2026-11-30T01:27:51+00:00,2026-11-30T01:19:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,59
