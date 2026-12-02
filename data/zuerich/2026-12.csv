@@ -334,3 +334,14 @@ collected_utc,source_utc,id,name,status,free
 2026-12-02T00:18:31+00:00,2026-12-01T23:57:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,157
 2026-12-02T00:18:31+00:00,2026-12-01T23:23:20Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,46
 2026-12-02T00:18:31+00:00,2026-12-02T00:06:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
+2026-12-02T02:45:45+00:00,2026-12-02T02:44:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,530
+2026-12-02T02:45:45+00:00,2026-12-02T01:21:20Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,119
+2026-12-02T02:45:45+00:00,2026-12-02T00:55:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,162
+2026-12-02T02:45:45+00:00,2026-12-02T02:44:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,459
+2026-12-02T02:45:45+00:00,2026-12-02T00:20:20Z,stampfenbach,Parkhaus Stampfenbach / Niklausstrasse 1,open,158
+2026-12-02T02:45:45+00:00,2026-12-02T02:00:21Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,84
+2026-12-02T02:45:45+00:00,2026-12-02T02:07:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,490
+2026-12-02T02:45:45+00:00,2026-12-02T02:44:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,423
+2026-12-02T02:45:45+00:00,2026-12-02T02:13:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,157
+2026-12-02T02:45:45+00:00,2026-12-02T01:11:20Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,48
+2026-12-02T02:45:45+00:00,2026-12-02T02:26:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
