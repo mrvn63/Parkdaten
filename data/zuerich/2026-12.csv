@@ -665,3 +665,16 @@ collected_utc,source_utc,id,name,status,free
 2026-12-03T00:27:02+00:00,2026-12-02T23:55:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,158
 2026-12-03T00:27:02+00:00,2026-12-03T00:13:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,47
 2026-12-03T00:27:02+00:00,2026-12-03T00:25:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
+2026-12-03T03:07:09+00:00,2026-12-03T03:06:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,521
+2026-12-03T03:07:09+00:00,2026-12-03T01:38:20Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,118
+2026-12-03T03:07:09+00:00,2026-12-03T02:30:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,152
+2026-12-03T03:07:09+00:00,2026-12-03T03:06:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,470
+2026-12-03T03:07:09+00:00,2026-12-03T00:44:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,258
+2026-12-03T03:07:09+00:00,2026-12-03T00:42:21Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,173
+2026-12-03T03:07:09+00:00,2026-12-03T00:28:21Z,talgarten,Parkhaus Talgarten / Nüschelerstrasse 31,open,55
+2026-12-03T03:07:09+00:00,2026-12-03T02:51:20Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,90
+2026-12-03T03:07:09+00:00,2026-12-03T02:42:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,492
+2026-12-03T03:07:09+00:00,2026-12-03T03:05:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,424
+2026-12-03T03:07:09+00:00,2026-12-03T02:43:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,159
+2026-12-03T03:07:09+00:00,2026-12-03T02:13:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,49
+2026-12-03T03:07:09+00:00,2026-12-03T02:25:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
