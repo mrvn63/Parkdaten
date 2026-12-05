@@ -1680,3 +1680,21 @@ collected_utc,source_utc,id,name,status,free
 2026-12-05T03:29:46+00:00,2026-12-05T03:04:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,158
 2026-12-05T03:29:46+00:00,2026-12-05T02:25:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,59
 2026-12-05T03:29:46+00:00,2026-12-05T03:18:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
+2026-12-05T04:35:24+00:00,2026-12-05T04:31:20Z,center_11,Parkhaus Center Eleven / Sophie-Täuber-Strasse 4,open,312
+2026-12-05T04:35:24+00:00,2026-12-05T04:34:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,505
+2026-12-05T04:35:24+00:00,2026-12-05T04:27:21Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,109
+2026-12-05T04:35:24+00:00,2026-12-05T04:33:21Z,dorflinde,Parkhaus Dorflinde / Schwamendingenstrasse 31,open,40
+2026-12-05T04:35:24+00:00,2026-12-05T03:31:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,123
+2026-12-05T04:35:24+00:00,2026-12-05T04:31:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,93
+2026-12-05T04:35:24+00:00,2026-12-05T04:33:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,148
+2026-12-05T04:35:24+00:00,2026-12-05T04:27:20Z,helvetia,Parkhaus Helvetiaplatz / Molkenstrasse 5/9,open,67
+2026-12-05T04:35:24+00:00,2026-12-05T04:33:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,448
+2026-12-05T04:35:24+00:00,2026-12-05T03:41:20Z,jungholz,Parkhaus Jungholz / Jungholzstrasse 19,open,138
+2026-12-05T04:35:24+00:00,2026-12-05T04:20:21Z,max_bill_platz,Parkhaus Max-Bill-Platz / Armin-Bollinger-Weg,open,89
+2026-12-05T04:35:24+00:00,2026-12-05T03:29:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,113
+2026-12-05T04:35:24+00:00,2026-12-05T04:30:21Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,172
+2026-12-05T04:35:24+00:00,2026-12-05T03:51:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,494
+2026-12-05T04:35:24+00:00,2026-12-05T04:27:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,393
+2026-12-05T04:35:24+00:00,2026-12-05T04:32:21Z,zuerichhorn,Parkhaus Zürichhorn / Dufourstrasse 142,open,47
+2026-12-05T04:35:24+00:00,2026-12-05T04:34:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,155
+2026-12-05T04:35:24+00:00,2026-12-05T03:42:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
