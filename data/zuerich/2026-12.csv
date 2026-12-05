@@ -1635,3 +1635,27 @@ collected_utc,source_utc,id,name,status,free
 2026-12-05T00:42:59+00:00,2026-12-04T23:48:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,158
 2026-12-05T00:42:59+00:00,2026-12-05T00:29:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,58
 2026-12-05T00:42:59+00:00,2026-12-04T23:53:21Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,59
+2026-12-05T02:19:18+00:00,2026-12-05T02:05:21Z,bleicherweg,Parkhaus Bleicherweg / Beethovenstrasse 35,open,121
+2026-12-05T02:19:18+00:00,2026-12-05T02:06:20Z,center_11,Parkhaus Center Eleven / Sophie-Täuber-Strasse 4,open,316
+2026-12-05T02:19:18+00:00,2026-12-05T02:18:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,462
+2026-12-05T02:19:18+00:00,2026-12-05T01:59:20Z,cityport,Parkhaus Cityport / Affolternstrasse 56,open,137
+2026-12-05T02:19:18+00:00,2026-12-05T02:12:21Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,109
+2026-12-05T02:19:18+00:00,2026-12-05T01:53:21Z,feldegg,Parkhaus Feldegg / Riesbachstrasse 7,open,126
+2026-12-05T02:19:18+00:00,2026-12-05T02:13:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,116
+2026-12-05T02:19:18+00:00,2026-12-05T01:18:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,87
+2026-12-05T02:19:18+00:00,2026-12-05T02:14:20Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,146
+2026-12-05T02:19:18+00:00,2026-12-05T01:24:21Z,helvetia,Parkhaus Helvetiaplatz / Molkenstrasse 5/9,open,32
+2026-12-05T02:19:18+00:00,2026-12-05T02:18:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,446
+2026-12-05T02:19:18+00:00,2026-12-05T01:56:20Z,jelmoli,Parkhaus Jelmoli / Steinmühleplatz 1,open,204
+2026-12-05T02:19:18+00:00,2026-12-05T02:11:20Z,jungholz,Parkhaus Jungholz / Jungholzstrasse 19,open,139
+2026-12-05T02:19:18+00:00,2026-12-05T01:08:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,112
+2026-12-05T02:19:18+00:00,2026-12-05T01:35:21Z,opera,Parkhaus Opéra / Schillerstrasse 5,open,269
+2026-12-05T02:19:18+00:00,2026-12-05T01:44:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,267
+2026-12-05T02:19:18+00:00,2026-12-05T01:55:20Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,169
+2026-12-05T02:19:18+00:00,2026-12-05T02:08:20Z,stampfenbach,Parkhaus Stampfenbach / Niklausstrasse 1,open,150
+2026-12-05T02:19:18+00:00,2026-12-05T02:18:21Z,talgarten,Parkhaus Talgarten / Nüschelerstrasse 31,open,69
+2026-12-05T02:19:18+00:00,2026-12-05T02:03:21Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,77
+2026-12-05T02:19:18+00:00,2026-12-05T02:10:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,495
+2026-12-05T02:19:18+00:00,2026-12-05T02:17:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,387
+2026-12-05T02:19:18+00:00,2026-12-05T01:21:20Z,zuerichhorn,Parkhaus Zürichhorn / Dufourstrasse 142,open,40
+2026-12-05T02:19:18+00:00,2026-12-05T01:53:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,58
