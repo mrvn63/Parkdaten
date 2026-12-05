@@ -1741,3 +1741,34 @@ collected_utc,source_utc,id,name,status,free
 2026-12-05T06:34:28+00:00,2026-12-05T06:33:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,142
 2026-12-05T06:34:28+00:00,2026-12-05T06:32:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,58
 2026-12-05T06:34:28+00:00,2026-12-05T06:29:21Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,54
+2026-12-05T07:55:23+00:00,2026-12-05T07:46:21Z,accu,Parkhaus Accu / Otto-Schütz-Weg,open,160
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:20Z,albisriederplatz,Parkhaus Albisriederplatz / Badenerstrasse 380,open,50
+2026-12-05T07:55:23+00:00,2026-12-05T07:53:21Z,bleicherweg,Parkhaus Bleicherweg / Beethovenstrasse 35,open,115
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:20Z,center_11,Parkhaus Center Eleven / Sophie-Täuber-Strasse 4,open,276
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,451
+2026-12-05T07:55:23+00:00,2026-12-05T07:21:20Z,cityport,Parkhaus Cityport / Affolternstrasse 56,open,136
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,107
+2026-12-05T07:55:23+00:00,2026-12-05T07:49:21Z,dorflinde,Parkhaus Dorflinde / Schwamendingenstrasse 31,open,36
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,feldegg,Parkhaus Feldegg / Riesbachstrasse 7,open,114
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,102
+2026-12-05T07:55:23+00:00,2026-12-05T07:50:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,76
+2026-12-05T07:55:23+00:00,2026-12-05T07:51:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,123
+2026-12-05T07:55:23+00:00,2026-12-05T07:49:21Z,helvetia,Parkhaus Helvetiaplatz / Molkenstrasse 5/9,open,45
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,422
+2026-12-05T07:55:23+00:00,2026-12-05T07:53:20Z,jelmoli,Parkhaus Jelmoli / Steinmühleplatz 1,open,186
+2026-12-05T07:55:23+00:00,2026-12-05T07:53:20Z,jungholz,Parkhaus Jungholz / Jungholzstrasse 19,open,128
+2026-12-05T07:55:23+00:00,2026-12-05T07:49:21Z,max_bill_platz,Parkhaus Max-Bill-Platz / Armin-Bollinger-Weg,open,83
+2026-12-05T07:55:23+00:00,2026-12-05T07:45:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,105
+2026-12-05T07:55:23+00:00,2026-12-05T07:53:21Z,octavo,Parkhaus Octavo / Brown-Boveri-Strasse 2,open,104
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,opera,Parkhaus Opéra / Schillerstrasse 5,open,241
+2026-12-05T07:55:23+00:00,2026-12-05T07:50:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,258
+2026-12-05T07:55:23+00:00,2026-12-05T07:48:20Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,165
+2026-12-05T07:55:23+00:00,2026-12-05T07:52:20Z,stampfenbach,Parkhaus Stampfenbach / Niklausstrasse 1,open,151
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:20Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,79
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,484
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,342
+2026-12-05T07:55:23+00:00,2026-12-05T07:44:21Z,utoquai,Parkhaus Utoquai / Färberstrasse 6,open,79
+2026-12-05T07:55:23+00:00,2026-12-05T07:53:20Z,zuerichhorn,Parkhaus Zürichhorn / Dufourstrasse 142,open,45
+2026-12-05T07:55:23+00:00,2026-12-05T07:52:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,128
+2026-12-05T07:55:23+00:00,2026-12-05T07:54:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,55
+2026-12-05T07:55:23+00:00,2026-12-05T07:49:21Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,49
