@@ -4109,3 +4109,38 @@ collected_utc,source_utc,id,name,status,free
 2026-12-08T20:37:27+00:00,2026-12-08T20:36:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,29
 2026-12-08T20:37:27+00:00,2026-12-08T20:33:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,61
 2026-12-08T20:37:27+00:00,2026-12-08T20:32:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,52
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,accu,Parkhaus Accu / Otto-Schütz-Weg,open,115
+2026-12-08T21:34:01+00:00,2026-12-08T21:12:20Z,albisriederplatz,Parkhaus Albisriederplatz / Badenerstrasse 380,open,57
+2026-12-08T21:34:01+00:00,2026-12-08T21:30:21Z,bleicherweg,Parkhaus Bleicherweg / Beethovenstrasse 35,open,122
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:20Z,center_11,Parkhaus Center Eleven / Sophie-Täuber-Strasse 4,open,104
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,396
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:20Z,cityport,Parkhaus Cityport / Affolternstrasse 56,open,86
+2026-12-08T21:34:01+00:00,2026-12-08T21:31:20Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,104
+2026-12-08T21:34:01+00:00,2026-12-08T21:14:21Z,dorflinde,Parkhaus Dorflinde / Schwamendingenstrasse 31,open,6
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,feldegg,Parkhaus Feldegg / Riesbachstrasse 7,open,113
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,107
+2026-12-08T21:34:01+00:00,2026-12-08T21:21:21Z,hafen_enge,Parkhaus Hafen Enge / Mythenquai 21,open,124
+2026-12-08T21:34:01+00:00,2026-12-08T21:17:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,96
+2026-12-08T21:34:01+00:00,2026-12-08T21:30:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,129
+2026-12-08T21:34:01+00:00,2026-12-08T21:26:21Z,helvetia,Parkhaus Helvetiaplatz / Molkenstrasse 5/9,open,39
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,396
+2026-12-08T21:34:01+00:00,2026-12-08T21:30:20Z,jelmoli,Parkhaus Jelmoli / Steinmühleplatz 1,open,119
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:20Z,jungholz,Parkhaus Jungholz / Jungholzstrasse 19,open,21
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,max_bill_platz,Parkhaus Max-Bill-Platz / Armin-Bollinger-Weg,open,79
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:20Z,messe,Parkhaus Messe Zürich AG / Andreasstrasse 65,open,587
+2026-12-08T21:34:01+00:00,2026-12-08T21:07:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,20
+2026-12-08T21:34:01+00:00,2026-12-08T21:31:21Z,octavo,Parkhaus Octavo / Brown-Boveri-Strasse 2,open,58
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,opera,Parkhaus Opéra / Schillerstrasse 5,open,232
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,park_hyatt,Parkhaus Park Hyatt / Beethovenstrasse 21,open,247
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,parkside,Parkhaus Parkside / Sophie-Täuber-Strasse 10,open,13
+2026-12-08T21:34:01+00:00,2026-12-08T21:27:21Z,pfingstweid,Parkhaus Pfingstweid / Pfingstweidstrasse 1,open,154
+2026-12-08T21:34:01+00:00,2026-12-08T21:05:20Z,stampfenbach,Parkhaus Stampfenbach / Niklausstrasse 1,open,150
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,talgarten,Parkhaus Talgarten / Nüschelerstrasse 31,open,30
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,79
+2026-12-08T21:34:01+00:00,2026-12-08T21:26:21Z,uni_irchel,Parkhaus Uni Irchel / Winterthurerstrasse 181,open,487
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,365
+2026-12-08T21:34:01+00:00,2026-12-08T21:31:21Z,utoquai,Parkhaus Utoquai / Färberstrasse 6,open,48
+2026-12-08T21:34:01+00:00,2026-12-08T21:13:21Z,zuerichhorn,Parkhaus Zürichhorn / Dufourstrasse 142,open,43
+2026-12-08T21:34:01+00:00,2026-12-08T21:33:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,34
+2026-12-08T21:34:01+00:00,2026-12-08T21:32:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,34
+2026-12-08T21:34:01+00:00,2026-12-08T21:00:20Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
