@@ -3589,3 +3589,17 @@ collected_utc,source_utc,id,name,status,free
 2026-12-07T23:43:14+00:00,2026-12-07T23:38:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,155
 2026-12-07T23:43:14+00:00,2026-12-07T23:22:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,56
 2026-12-07T23:43:14+00:00,2026-12-07T23:30:21Z,puls5,Puls 5 Parkgarage / Giessereistrasse 18,open,58
+2026-12-08T00:41:38+00:00,2026-12-08T00:40:20Z,cp,Parkhaus City Parking / Gessnerallee 14,open,501
+2026-12-08T00:41:38+00:00,2026-12-08T00:37:20Z,crowne_plaza,Parkhaus Crowne Plaza / Badenerstrasse 420,open,108
+2026-12-08T00:41:38+00:00,2026-12-08T00:07:21Z,feldegg,Parkhaus Feldegg / Riesbachstrasse 7,open,124
+2026-12-08T00:41:38+00:00,2026-12-07T23:54:20Z,globus,Parkhaus Globus / Löwenstrasse 50,open,126
+2026-12-08T00:41:38+00:00,2026-12-07T23:46:21Z,hardau,Parkhaus Hardau II / Bullingerstrasse 73,open,94
+2026-12-08T00:41:38+00:00,2026-12-08T00:33:21Z,hb,Parkhaus Hauptbahnhof / Sihlquai 41,open,155
+2026-12-08T00:41:38+00:00,2026-12-08T00:22:21Z,helvetia,Parkhaus Helvetiaplatz / Molkenstrasse 5/9,open,56
+2026-12-08T00:41:38+00:00,2026-12-08T00:40:21Z,promenade,Parkhaus Hohe Promenade / Rämistrasse 22a,open,458
+2026-12-08T00:41:38+00:00,2026-12-07T23:51:21Z,nordhaus,Parkhaus Nordhaus / Siewerdtstrasse 8,open,107
+2026-12-08T00:41:38+00:00,2026-12-08T00:35:21Z,opera,Parkhaus Opéra / Schillerstrasse 5,open,280
+2026-12-08T00:41:38+00:00,2026-12-08T00:29:21Z,unispital_nord,Parkhaus USZ Nord / Frauenklinikstrasse,open,83
+2026-12-08T00:41:38+00:00,2026-12-08T00:33:21Z,urania,Parkhaus Urania / Uraniastrasse 3,open,406
+2026-12-08T00:41:38+00:00,2026-12-07T23:49:21Z,theater_11,Parkplatz Theater 11 / Dörfli-/Thurgauerstrasse,open,156
+2026-12-08T00:41:38+00:00,2026-12-08T00:14:21Z,unispital_sued,Parkplatz USZ Süd / Gloriastrasse,open,57
