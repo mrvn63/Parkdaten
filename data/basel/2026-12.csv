@@ -6899,3 +6899,18 @@ collected_utc,source_utc,id,name,status,free,total
 2026-12-27T15:43:59+00:00,2026-12-27T15:45:00+00:00,postbasel,Parkhaus Post Basel,offen,77,
 2026-12-27T15:43:59+00:00,2026-12-27T15:45:00+00:00,anfos,Parkhaus Anfos,zu,168,165
 2026-12-27T15:43:59+00:00,2026-12-27T15:45:00+00:00,kunstmuseum,Parkhaus Kunstmuseum,offen,128,350
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,city,Parkhaus City,offen,1042,1114
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,europe,Parkhaus Europe,offen,60,120
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,rebgasse,Parkhaus Rebgasse,offen,0,250
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,aeschen,Parkhaus Aeschen,offen,88,95
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,claramatte,Parkhaus Claramatte,offen,89,120
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,centralbahn,Parkhaus Centralbahn,offen,208,287
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,bahnhofsued,Parkhaus Bahnhof Süd,offen,80,100
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,elisabethen,Parkhaus Elisabethen,offen,704,840
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,steinen,Parkhaus Steinen,offen,350,526
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,storchen,Parkhaus Storchen,offen,88,142
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,badbahnhof,Parkhaus Bad. Bahnhof,offen,489,750
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,clarahuus,Parkhaus Clarahuus,offen,42,52
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,postbasel,Parkhaus Post Basel,offen,77,
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,anfos,Parkhaus Anfos,zu,168,165
+2026-12-27T20:11:56+00:00,2026-12-27T20:13:00+00:00,kunstmuseum,Parkhaus Kunstmuseum,offen,246,350
